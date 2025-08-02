@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Баночка Маше від Назара</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(#fff0f5, #ffe4e1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 50px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      color: #d6336c;
+      font-size: 36px;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite;
+    }
+
+    .note-box {
+      background: #ffffff;
+      border: 2px dashed #ffb6c1;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 182, 193, 0.4);
+      margin-top: 20px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    button {
+      padding: 15px 30px;
+      background-color: #ff6b81;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff3e57;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <h1>Баночка Маше від Назара 💖</h1>
+  <button onclick="showRandomNote()">Відкрити записочку 💌</button>
+  <div class="note-box" id="noteBox">Натисни на кнопку, щоб побачити записочку!</div>
+
+  <script>
+    const notes = [
+      "Ти — мій найкращий збіг у житті 💘",
+      "Я пам’ятаю твою усмішку навіть із закритими очима 😍",
+      "Хочу прокидатися з тобою поруч кожного ранку 🌅",
+      "Твої очі — мій улюблений космос ✨",
+      "Обійняв би тебе так, щоб відпускати не хотілося 🤗",
+      "З першого повідомлення ти стала для мене особливою 💌",
+      "Коли ти мовчиш — я все одно чую, як сильно люблю тебе 💞",
+      "Одного дня ми будемо сміятись з цих моментів разом — в обіймах 🛋️",
+      "Твої фото — мій улюблений витвір мистецтва 📸",
+      "Якщо ти зараз посміхаєшся — значить я зробив усе правильно 💋"
+    ];
+
+    function showRandomNote() {
+      const note = notes[Math.floor(Math.random() * notes.length)];
+      document.getElementById("noteBox").innerText = note;
+    }
+  </script>
+</body>
+</html>
